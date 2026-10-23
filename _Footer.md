@@ -1,0 +1,1 @@
+<sub>[Selldone® Business OS](https://selldone.com) · [Open-source ecosystem](https://github.com/selldone) · [vendor-sdk repository](https://github.com/selldone/vendor-sdk) · [Report an issue](https://github.com/selldone/vendor-sdk/issues) · [Security](mailto:security@selldone.com)</sub>
